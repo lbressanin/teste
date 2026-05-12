@@ -1,0 +1,62 @@
+{
+  "name": "Fornecedor",
+  "type": "object",
+  "properties": {
+    "tipo_pessoa": {
+      "type": "string",
+      "enum": [
+        "fisica",
+        "juridica"
+      ],
+      "default": "juridica"
+    },
+    "nome_razao": {
+      "type": "string",
+      "description": "Nome ou Raz\u00e3o Social"
+    },
+    "cpf_cnpj": {
+      "type": "string"
+    },
+    "rg_ie": {
+      "type": "string",
+      "description": "RG ou Inscri\u00e7\u00e3o Estadual"
+    },
+    "telefone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "cep": {
+      "type": "string"
+    },
+    "logradouro": {
+      "type": "string"
+    },
+    "numero": {
+      "type": "string"
+    },
+    "complemento": {
+      "type": "string"
+    },
+    "bairro": {
+      "type": "string"
+    },
+    "cidade": {
+      "type": "string"
+    },
+    "uf": {
+      "type": "string"
+    },
+    "observacoes": {
+      "type": "string"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "nome_razao"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Pedido",
+  "type": "object",
+  "properties": {
+    "pedido_number": {
+      "type": "number",
+      "description": "N\u00famero sequencial do pedido"
+    },
+    "comanda_id": {
+      "type": "string",
+      "description": "ID da comanda origem"
+    },
+    "comanda_number": {
+      "type": "number",
+      "description": "N\u00famero da comanda"
+    },
+    "setor": {
+      "type": "string",
+      "description": "Setor destino (ex: Cozinha, Bar)"
+    },
+    "items": {
+      "type": "array",
+      "description": "Itens deste pedido",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "product_name": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "unit_price": {
+            "type": "number"
+          },
+          "total": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "preparando",
+        "pronto"
+      ],
+      "default": "preparando"
+    },
+    "total_amount": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "pedido_number",
+    "comanda_id",
+    "items",
+    "setor"
+  ]
+}

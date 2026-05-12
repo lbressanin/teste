@@ -1,0 +1,50 @@
+{
+  "name": "MovimentacaoLog",
+  "type": "object",
+  "properties": {
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "abertura_comanda",
+        "fechamento_comanda",
+        "lancamento_item",
+        "abertura_caixa",
+        "fechamento_caixa",
+        "ajuste_estoque",
+        "entrada_estoque",
+        "saida_estoque",
+        "cadastro_cliente",
+        "cadastro_produto",
+        "ajuste_pontos"
+      ],
+      "description": "Tipo da movimenta\u00e7\u00e3o"
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "referencia_id": {
+      "type": "string",
+      "description": "ID do registro relacionado"
+    },
+    "referencia_tipo": {
+      "type": "string",
+      "description": "Tipo do registro (Comanda, Pedido, etc)"
+    },
+    "operador_id": {
+      "type": "string"
+    },
+    "operador_nome": {
+      "type": "string"
+    },
+    "valor": {
+      "type": "number"
+    },
+    "dados_extras": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "tipo",
+    "operador_nome"
+  ]
+}

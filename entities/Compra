@@ -1,0 +1,43 @@
+{
+  "name": "Compra",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "ID do produto"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "fornecedor": {
+      "type": "string"
+    },
+    "quantidade": {
+      "type": "number",
+      "default": 1
+    },
+    "custo_unitario": {
+      "type": "number",
+      "description": "Custo por unidade nesta compra"
+    },
+    "custo_total": {
+      "type": "number"
+    },
+    "data_compra": {
+      "type": "string",
+      "format": "date"
+    },
+    "nota_fiscal": {
+      "type": "string"
+    },
+    "observacoes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "quantidade",
+    "custo_unitario"
+  ]
+}

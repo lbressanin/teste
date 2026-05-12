@@ -1,0 +1,36 @@
+{
+  "name": "EstoqueAjuste",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "entrada",
+        "saida",
+        "ajuste"
+      ],
+      "description": "Tipo do movimento"
+    },
+    "quantidade": {
+      "type": "number"
+    },
+    "motivo": {
+      "type": "string"
+    },
+    "operador_nome": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "tipo",
+    "quantidade"
+  ]
+}

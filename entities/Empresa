@@ -1,0 +1,94 @@
+{
+  "name": "Empresa",
+  "type": "object",
+  "properties": {
+    "razao_social": {
+      "type": "string"
+    },
+    "nome_fantasia": {
+      "type": "string"
+    },
+    "cnpj": {
+      "type": "string"
+    },
+    "ie": {
+      "type": "string"
+    },
+    "im": {
+      "type": "string"
+    },
+    "cep": {
+      "type": "string"
+    },
+    "logradouro": {
+      "type": "string"
+    },
+    "numero": {
+      "type": "string"
+    },
+    "complemento": {
+      "type": "string"
+    },
+    "bairro": {
+      "type": "string"
+    },
+    "cidade": {
+      "type": "string"
+    },
+    "uf": {
+      "type": "string"
+    },
+    "telefone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "regime_tributario": {
+      "type": "string",
+      "enum": [
+        "simples_nacional",
+        "lucro_presumido",
+        "lucro_real"
+      ],
+      "default": "simples_nacional"
+    },
+    "csc": {
+      "type": "string"
+    },
+    "csc_id": {
+      "type": "string"
+    },
+    "certificado_url": {
+      "type": "string",
+      "description": "URL do certificado digital A1 (.pfx)"
+    },
+    "certificado_senha": {
+      "type": "string"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "URL do logotipo da empresa"
+    },
+    "ambiente": {
+      "type": "string",
+      "enum": [
+        "homologacao",
+        "producao"
+      ],
+      "default": "homologacao"
+    },
+    "ultimo_nfce": {
+      "type": "number",
+      "default": 0
+    },
+    "serie_nfce": {
+      "type": "number",
+      "default": 1
+    }
+  },
+  "required": [
+    "razao_social",
+    "cnpj"
+  ]
+}

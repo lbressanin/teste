@@ -1,0 +1,69 @@
+{
+  "name": "CaixaSessao",
+  "type": "object",
+  "properties": {
+    "operador_id": {
+      "type": "string",
+      "description": "ID do operador que abriu o caixa"
+    },
+    "operador_nome": {
+      "type": "string"
+    },
+    "saldo_inicial": {
+      "type": "number",
+      "default": 0,
+      "description": "Valor em caixa ao abrir"
+    },
+    "saldo_final": {
+      "type": "number",
+      "description": "Valor informado no fechamento"
+    },
+    "total_vendas": {
+      "type": "number",
+      "default": 0
+    },
+    "total_dinheiro": {
+      "type": "number",
+      "default": 0
+    },
+    "total_credito": {
+      "type": "number",
+      "default": 0
+    },
+    "total_debito": {
+      "type": "number",
+      "default": 0
+    },
+    "total_pix": {
+      "type": "number",
+      "default": 0
+    },
+    "qtd_comandas": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "aberto",
+        "fechado"
+      ],
+      "default": "aberto"
+    },
+    "abertura_date": {
+      "type": "string",
+      "description": "Data/hora de abertura"
+    },
+    "fechamento_date": {
+      "type": "string",
+      "description": "Data/hora de fechamento"
+    },
+    "observacoes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "operador_nome",
+    "saldo_inicial"
+  ]
+}

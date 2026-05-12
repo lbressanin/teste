@@ -1,0 +1,57 @@
+{
+  "name": "Customer",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Nome completo do cliente"
+    },
+    "cpf": {
+      "type": "string",
+      "description": "CPF do cliente"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Telefone do cliente"
+    },
+    "data_nascimento": {
+      "type": "string",
+      "format": "date",
+      "description": "Data de nascimento (opcional)"
+    },
+    "card_number": {
+      "type": "string",
+      "description": "N\u00famero do cart\u00e3o vinculado ao cliente"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Se o cliente est\u00e1 ativo"
+    },
+    "pontos": {
+      "type": "number",
+      "default": 0,
+      "description": "Pontos de fidelidade acumulados"
+    },
+    "total_gasto": {
+      "type": "number",
+      "default": 0,
+      "description": "Total gasto pelo cliente"
+    },
+    "nivel": {
+      "type": "string",
+      "enum": [
+        "bronze",
+        "prata",
+        "ouro",
+        "diamante"
+      ],
+      "default": "bronze",
+      "description": "N\u00edvel de fidelidade"
+    }
+  },
+  "required": [
+    "full_name",
+    "cpf"
+  ]
+}

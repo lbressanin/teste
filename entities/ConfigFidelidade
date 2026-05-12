@@ -1,0 +1,33 @@
+{
+  "name": "ConfigFidelidade",
+  "type": "object",
+  "properties": {
+    "pontos_por_real": {
+      "type": "number",
+      "default": 1,
+      "description": "Quantos pontos o cliente ganha por R$1,00 gasto"
+    },
+    "valor_por_ponto": {
+      "type": "number",
+      "default": 0.01,
+      "description": "Valor em R$ de cada ponto resgatado"
+    },
+    "pontos_nivel_prata": {
+      "type": "number",
+      "default": 500
+    },
+    "pontos_nivel_ouro": {
+      "type": "number",
+      "default": 1500
+    },
+    "pontos_nivel_diamante": {
+      "type": "number",
+      "default": 4000
+    },
+    "ativo": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": []
+}

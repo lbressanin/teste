@@ -1,0 +1,81 @@
+{
+  "name": "Comanda",
+  "type": "object",
+  "properties": {
+    "number": {
+      "type": "number",
+      "description": "N\u00famero da comanda"
+    },
+    "table_number": {
+      "type": "number",
+      "description": "N\u00famero da mesa vinculada"
+    },
+    "customer_id": {
+      "type": "string",
+      "description": "ID do cliente vinculado"
+    },
+    "customer_name": {
+      "type": "string",
+      "description": "Nome do cliente"
+    },
+    "customer_cpf": {
+      "type": "string",
+      "description": "CPF do cliente"
+    },
+    "items": {
+      "type": "array",
+      "description": "Itens lan\u00e7ados na comanda",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "product_name": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "unit_price": {
+            "type": "number"
+          },
+          "total": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "pedidos": {
+      "type": "array",
+      "description": "IDs dos pedidos vinculados",
+      "items": {
+        "type": "string"
+      }
+    },
+    "total_amount": {
+      "type": "number",
+      "description": "Valor total acumulado da comanda"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "aberta",
+        "fechada"
+      ],
+      "default": "aberta"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "dinheiro",
+        "credito",
+        "debito",
+        "pix"
+      ]
+    }
+  },
+  "required": [
+    "number"
+  ]
+}

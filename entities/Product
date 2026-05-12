@@ -1,0 +1,89 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do produto"
+    },
+    "price": {
+      "type": "number",
+      "description": "Pre\u00e7o de venda do produto"
+    },
+    "category": {
+      "type": "string",
+      "description": "Categoria do produto"
+    },
+    "setor": {
+      "type": "string",
+      "description": "Setor destino (ex: Cozinha, Bar)"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL da imagem do produto"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Se o produto est\u00e1 ativo"
+    },
+    "custo_medio": {
+      "type": "number",
+      "default": 0,
+      "description": "Custo m\u00e9dio de compra"
+    },
+    "markup": {
+      "type": "number",
+      "default": 0,
+      "description": "Markup aplicado (%)"
+    },
+    "estoque_atual": {
+      "type": "number",
+      "default": 0,
+      "description": "Quantidade em estoque"
+    },
+    "estoque_minimo": {
+      "type": "number",
+      "default": 0,
+      "description": "Estoque m\u00ednimo antes de alertar"
+    },
+    "ncm": {
+      "type": "string",
+      "description": "C\u00f3digo NCM (8 d\u00edgitos)"
+    },
+    "cst": {
+      "type": "string",
+      "description": "C\u00f3digo CST/CSOSN"
+    },
+    "cfop": {
+      "type": "string",
+      "description": "CFOP (ex: 5102)"
+    },
+    "cbs": {
+      "type": "number",
+      "description": "Al\u00edquota CBS (%)"
+    },
+    "ibs": {
+      "type": "number",
+      "description": "Al\u00edquota IBS (%)"
+    },
+    "pis_cst": {
+      "type": "string",
+      "description": "CST PIS"
+    },
+    "cofins_cst": {
+      "type": "string",
+      "description": "CST COFINS"
+    },
+    "unidade": {
+      "type": "string",
+      "description": "Unidade de medida (UN, KG, etc)",
+      "default": "UN"
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "category"
+  ]
+}

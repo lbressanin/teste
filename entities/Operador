@@ -1,0 +1,71 @@
+{
+  "name": "Operador",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "description": "Nome do operador"
+    },
+    "funcao": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "caixa",
+        "garcom",
+        "cozinha"
+      ],
+      "default": "caixa",
+      "description": "Fun\u00e7\u00e3o do operador"
+    },
+    "pin": {
+      "type": "string",
+      "description": "PIN num\u00e9rico de acesso (4-6 d\u00edgitos)"
+    },
+    "permissoes": {
+      "type": "object",
+      "description": "M\u00f3dulos que o operador pode acessar",
+      "properties": {
+        "caixa": {
+          "type": "boolean",
+          "default": true
+        },
+        "lancamento": {
+          "type": "boolean",
+          "default": true
+        },
+        "pedidos": {
+          "type": "boolean",
+          "default": true
+        },
+        "comandas": {
+          "type": "boolean",
+          "default": true
+        },
+        "produtos": {
+          "type": "boolean",
+          "default": false
+        },
+        "clientes": {
+          "type": "boolean",
+          "default": false
+        },
+        "configuracoes": {
+          "type": "boolean",
+          "default": false
+        },
+        "operadores": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "nome",
+    "pin"
+  ]
+}
